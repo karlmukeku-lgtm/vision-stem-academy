@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vision STEM Academy</title>
+
+ <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f5ff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            background-color: #123b70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h2 {
+            color: #123b70;
+            text-align: center;
+        }
+
+        p {
+            font-size: 17px;
+            text-align: center;
+            color: #333333;
+        }
+
+        button {
+            background-color: #087c55;
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 8px;
+            margin: 8px;
+            font-size: 16px;
+        }
+   
+ 
+nav {
+    background-color: #123b70;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    background-color: #087c55;
+    border-radius: 5px;
+}
+  
+.course-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.course-card h3 {
+    color: #123b70;
+    font-size: 22px;
+}
+
+.course-card p {
+    color: #444;
+    font-size: 15px;
+}
+
+.course-card a {
+    display: inline-block;
+    background-color: #087c55;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+}
+section {
+    padding: 20px 0;
+    margin-top: 25px;
+}
+
+section h2 {
+    background-color: #123b70;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.course-card {
+    margin-bottom: 15px;
+}
+#checkout {
+    display: none;
+}
+   #checkout h2 {
+    color: #0b6e4f;
+    text-align: center;
+}
+
+#selectedDocument {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+#selectedPrice {
+    font-size: 20px;
+    color: #0b6e4f;
+    font-weight: bold;
+}
+
+#paymentMessage {
+    margin-top: 15px;
+    font-weight: bold;
+          }
+ </style>
+</head>
+
+<body>
+
+    <h1>VISION STEM ACADEMY</h1>
+  
+<nav>
+    <a href="#home">Home</a>
+    <a href="#chemistry">Chemistry</a>
+    <a href="#physics">Physics</a>
+    <a href="#papers">Past Papers</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+<a href="#catalogue">Resources</a>
+</nav>
+
+
+    <h2>Welcome to Our Learning Platform</h2>
+
+    <p>Learn Chemistry and Physics with Mr. Kariuki.</p>
+
+    <h3>Our Learning Materials</h3>
+
+    <p>Explore notes, past papers and revision materials.</p>
+
+    <button>Start Learning</button>
+
+    <button>Buy Study Materials</button>
+
+
+<h2>Explore Our Learning Resources</h2>
+
+<div class="course-container">
+
+    <div class="course-card">
+        <h3>Chemistry</h3>
+        <p>Learn Chemistry concepts, notes and experiments.</p>
+        <a href="#chemistry">Explore Chemistry</a>
+    </div>
+
+    <div class="course-card">
+        <h3>Physics</h3>
+        <p>Discover Physics lessons and practical concepts.</p>
+        <a href="#physics">Explore Physics</a>
+    </div>
+
+    <div class="course-card">
+        <h3>Past Papers</h3>
+        <p>Practise using examination papers and marking schemes.</p>
+        <a href="#papers">View Papers</a>
+    </div>
+
+</div>
+
+<section id="home">
+    <h2>Home</h2>
+    <p>Welcome to Vision STEM Academy.</p>
+</section>
+
+
+<section id="chemistry">
+    <h2>CHEMISTRY</h2>
+
+    <p>Welcome to Chemistry learning.</p>
+
+    <div class="course-card">
+        <h3>Form 1 Chemistry</h3>
+        <p>Introduction to Chemistry</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 2 Chemistry</h3>
+        <p>Explore chemical concepts and reactions.</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 3 Chemistry</h3>
+        <p>Learn advanced Chemistry topics.</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 4 Chemistry</h3>
+        <p>Prepare for your Chemistry examinations.</p>
+        <button>View Lessons</button>
+    </div>
+</section>
+
+
+<section id="physics">
+    <h2>PHYSICS</h2>
+
+    <p>Welcome to Physics learning.</p>
+
+    <div class="course-card">
+        <h3>Form 1 Physics</h3>
+        <p>Introduction to Physics.</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 2 Physics</h3>
+        <p>Explore motion, forces and energy.</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 3 Physics</h3>
+        <p>Discover electricity and waves.</p>
+        <button>View Lessons</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Form 4 Physics</h3>
+        <p>Prepare for Physics examinations.</p>
+        <button>View Lessons</button>
+    </div>
+</section>
+
+
+<section id="papers">
+    <h2>Past Papers</h2>
+    <p>Find revision papers and marking schemes.</p>
+</section>
+
+<section id="shop">
+    <h2>Our Shop</h2>
+    <p>Purchase educational materials.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Contact Mr. Kariuki for learning support.</p>
+</section>
+<section id="shop">
+    <h2>Learning Materials Shop</h2>
+    <p>Get quality revision materials at affordable prices.</p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>KCSE Chemistry</h3>
+            <p>Revision Notes and Past Papers</p>
+            <p>Price: KSh 100</p>
+            <button onclick="buyDocument('KCSE Chemistry', 100)">
+    Buy Now
+            </button>
+          
+        </div>
+
+        <div class="course-card">
+            <h3>KCSE Physics</h3>
+            <p>Revision Notes and Past Papers</p>
+            <p>Price: KSh 100</p>
+          <button onclick="buyDocument('KCSE Physics', 100)">
+    Buy Now
+          </button>
+        </div>
+
+        <div class="course-card">
+            <h3>Marking Schemes</h3>
+            <p>KCSE Chemistry and Physics</p>
+            <p>Price: KSh 50</p>
+            <button onclick="buyDocument('Chemistry and Physics Marking Schemes', 50)">
+    Buy Now
+            </button>
+        </div>
+
+    </div>
+</section>
+<script>
+  function buyDocument(documentName, price) {
+    document.getElementById("selectedDocument").innerText =
+        "Selected document: " + documentName;
+
+    document.getElementById("selectedPrice").innerText =
+        "Total: KSh " + price;
+
+    let checkout = document.getElementById("checkout");
+
+    checkout.style.display = "block";
+
+    checkout.scrollIntoView({
+        behavior: "smooth"
+    });
+  }
+  function makePayment() {
+    let phone = document.getElementById("phone").value.trim();
+    let message = document.getElementById("paymentMessage");
+
+    if (!/^(07|01)\d{8}$/.test(phone)) {
+        message.innerText = "Please enter a valid Kenyan number, e.g. 0712345678";
+        message.style.color = "red";
+        return;
+    }
+
+    let documentName = document.getElementById("selectedDocument").innerText;
+    let price = document.getElementById("selectedPrice").innerText;
+
+    message.innerText =
+        "ORDER CONFIRMATION\n" +
+        documentName + "\n" +
+        price + "\n" +
+        "Phone: " + phone + "\n" +
+        "Your order is ready for M-Pesa integration.";
+
+    message.style.color = "green";
+      }
+
+</script>
+
+<section id="checkout">
+    <h2>Document Checkout</h2>
+
+    <p id="selectedDocument">Selected document: None</p>
+    <p id="selectedPrice">Price: KSh 0</p>
+
+    <label for="phone">M-Pesa Phone Number:</label>
+    <input
+        type="tel"
+        id="phone"
+        placeholder="07XXXXXXXX"
+    >
+
+    <button onclick="makePayment()">
+        Proceed to Payment
+    </button>
+
+    <p id="paymentMessage"></p>
+</section>
+
+<section id="catalogue">
+    <h2>Downloadable Learning Resources</h2>
+    <p>Access revision materials from Vision STEM Academy.</p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>Chemistry Past Papers</h3>
+            <p>KCSE revision papers.</p>
+            <a href="documents/chemistry-papers.pdf" download>
+                <button>Download PDF</button>
+            </a>
+        </div>
+
+        <div class="course-card">
+            <h3>Physics Past Papers</h3>
+            <p>KCSE revision papers.</p>
+            <a href="documents/physics-papers.pdf" download>
+                <button>Download PDF</button>
+            </a>
+        </div>
+
+        <div class="course-card">
+            <h3>Chemistry Marking Schemes</h3>
+            <p>KCSE marking schemes.</p>
+            <a href="documents/chemistry-schemes.pdf" download>
+                <button>Download PDF</button>
+            </a>
+        </div>
+
+        <div class="course-card">
+            <h3>Physics Marking Schemes</h3>
+            <p>KCSE marking schemes.</p>
+            <a href="documents/physics-schemes.pdf" download>
+                <button>Download PDF</button>
+            </a>
+        </div>
+
+    </div>
+</section>
+</body>
+</html>
+
